@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+@theme {
+  --color-brand-hero-primary: #DCB159;
+  --color-brand-hero-secondary: #CDA148;
+  --color-brand-hero-light: #E8BF71;
+  --color-brand-cream: #FFF1D2;
+  --color-brand-text: #2B1713;
+  --color-brand-maroon: #652D2A;
+  --color-brand-terracotta: #A94F3F;
+  /* Retaining some old colors if they are needed elsewhere but prioritizing the requested ones */
+  --color-brand-sand: #F3E4CC;
+  --color-brand-red: #9E3028;
+  --color-brand-mustard: #D89B28;
+  --color-brand-saffron: #D66A32;
+  --color-brand-green: #647347;
+  --color-brand-peacock: #287F7A;
+
+  --font-serif: var(--font-cormorant);
+  --font-hindi: var(--font-tiro);
+  --font-sans: var(--font-inter);
+}
+
+@layer base {
+  body {
+    @apply bg-brand-sand text-brand-text font-sans antialiased;
+    overflow-x: hidden;
+  }
+}
+
+.caveat-brush-regular {
+  font-family: "Caveat Brush", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.clay-card {
+  @apply bg-brand-cream shadow-md border border-brand-terracotta/20 rounded-xl relative overflow-hidden;
+  box-shadow: 0 10px 30px -10px rgba(169, 79, 63, 0.15), inset 0 2px 4px rgba(255, 255, 255, 0.4);
+}
+
+.text-editorial {
+  @apply font-serif tracking-tight;
+}
+
+.text-cultural {
+  @apply font-hindi leading-tight;
+}
